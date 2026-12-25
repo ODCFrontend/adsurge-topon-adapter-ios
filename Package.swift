@@ -13,7 +13,7 @@ let package = Package(
     )
   ],
   dependencies: [
-    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.0.2"),
+    .package(url: "https://github.com/ODCFrontend/adsurge-adn-ios.git", exact: "2.1.0"),
   ],
   targets: [
     .target(
@@ -27,8 +27,8 @@ let package = Package(
     .binaryTarget(
       name: "AdSurgeADNAdapterForTopOn",
       url:
-        "https://github.com/ODCFrontend/adsurge-topon-adapter-ios/releases/download/2.0.200/AdSurgeADNAdapterForTopOn.zip",
-      checksum: "ba4346548a6f853568b1c6c519b0dcb216c82e096b95cfac3fb08db0066a0eb7"
+        "https://github.com/ODCFrontend/adsurge-topon-adapter-ios/releases/download/2.1.0/AdSurgeADNAdapterForTopOn.zip",
+      checksum: "3c9ac7564bae2f88734c11044a15c1eed94bf15b4ec92edcc46dcc5f2bc93bbb"
     ),
   ]
 )
